@@ -1,10 +1,12 @@
 # Финальный проект 4-го спринта: BooksCollector
 
 ## Реализованные тесты
-- test_init_default_state
+- test_init_empty_books_genre
+- test_init_empty_favorites
+- test_init_five_genres
+- test_init_two_age_rated_genres
 - test_add_new_book_valid_names
-- test_add_new_book_name_too_long
-- test_add_new_book_empty_name
+- test_add_new_book_invalid_names
 - test_add_new_book_duplicate_keeps_genre
 - test_set_book_genre_all_valid_genres
 - test_set_book_genre_invalid_genre
